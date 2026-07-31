@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://eskinmedicarelimited.com/sitemap.xml
+
+# Allow search engines to index all pages
+Allow: /pages/
+Allow: /assets/
+
+# Disallow admin or backup files if any
+Disallow: /admin/
+Disallow: *.backup
